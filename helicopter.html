@@ -1,93 +1,1447 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <title>Helicopter Experiences | WhipsUrban Executives</title>
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Enquire about helicopter sightseeing, Nairobi city views, tourist experiences, private flights and special occasions with WhipsUrban Executives in Kenya.">
+
   <link rel="icon" type="image/x-icon" href="img/LOGO.ico">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Lato:wght@400;700;900&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+
   <link href="lib/animate/animate.min.css" rel="stylesheet">
   <link href="css/bootstrap.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
+
   <style>
-    :root{--heli-red:#d71920;--heli-gold:#d7ad52;--heli-dark:#11151d}
-    body{font-family:'Lato',sans-serif}
-    .heli-top{background:#17191e;color:#e7e7e7;font-size:13px;padding:9px 0}
-    .heli-hero{min-height:650px;display:flex;align-items:center;position:relative;color:#fff;background:linear-gradient(90deg,rgba(5,8,14,.94),rgba(5,8,14,.68) 48%,rgba(5,8,14,.12)),url('img/helicopter-jamhuri-promo.jpg') center 48%/cover no-repeat}
-    .heli-hero:after{content:'';position:absolute;inset:auto 0 0;height:100px;background:linear-gradient(transparent,#10141b)}
-    .heli-hero .container{position:relative;z-index:1;padding-top:75px;padding-bottom:90px}
-    .heli-kicker{font:800 12px Montserrat,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--heli-gold)}
-    .heli-hero h1{font:800 clamp(42px,6vw,76px)/1.04 Montserrat,sans-serif;max-width:720px;margin:18px 0}
-    .heli-hero h1 span{color:#f2cf7b}.heli-hero p{font-size:18px;max-width:590px;color:#e4e5e8}
-    .heli-btn{background:var(--heli-red);border:1px solid var(--heli-red);color:#fff;padding:14px 23px;font-weight:800;border-radius:4px;display:inline-block}
-    .heli-btn:hover{background:#a90f16;color:#fff}.heli-btn.gold{background:var(--heli-gold);border-color:var(--heli-gold);color:#171717}
-    .heli-section{padding:82px 0}.heli-dark{background:#11151d;color:#fff}.heli-soft{background:#f5f4f1}
-    .heli-title{font:800 clamp(30px,4vw,46px)/1.12 Montserrat,sans-serif;color:inherit;margin:12px 0}
-    .heli-lead{max-width:720px;color:#777d86}.heli-dark .heli-lead{color:#b6bbc4}
-    .heli-card{height:100%;background:#fff;border:1px solid #e6e3dd;border-radius:8px;padding:26px;box-shadow:0 8px 28px rgba(0,0,0,.04)}
-    .heli-card .ico{font-size:30px;color:var(--heli-red)}.heli-card h3{font:700 19px Montserrat,sans-serif;margin:14px 0 9px}.heli-card p{color:#69707a;margin:0;font-size:14px}
-    .heli-dark .heli-card{background:#1a202b;border-color:#303744}.heli-dark .heli-card p{color:#bbc1cb}
-    .heli-promo{background:linear-gradient(110deg,#71131a,#b51d27 60%,#65131a);color:#fff;border-radius:10px;padding:34px}
-    .heli-promo .amount{font:900 clamp(38px,5vw,58px) Montserrat,sans-serif}.heli-promo p{color:#f6dddd}
-    .heli-destination{background:#1b222d;border:1px solid #343b48;border-radius:6px;padding:20px;height:100%}.heli-destination b{display:block;color:#fff}.heli-destination span{display:block;color:#adb5c1;font-size:13px;margin-top:5px}
-    .heli-step{border-top:3px solid var(--heli-gold);padding-top:18px}.heli-step .n{color:var(--heli-gold);font-weight:800;letter-spacing:2px;font-size:12px}.heli-step p{color:#b8bec8;font-size:14px}
-    .heli-faq{max-width:900px;margin:auto}.heli-faq details{border-bottom:1px solid #343b48;padding:18px 0}.heli-faq summary{font-weight:700;cursor:pointer}.heli-faq p{color:#b8bec8;margin:10px 0 0;font-size:14px}
-    .heli-form{background:#fff;color:#222;border-radius:9px;padding:28px;box-shadow:0 15px 40px rgba(0,0,0,.16)}.heli-form label{display:block;font-size:12px;font-weight:800;margin:13px 0 5px}.heli-form input,.heli-form select,.heli-form textarea{width:100%;border:1px solid #d9dce1;border-radius:4px;padding:12px;font:inherit;font-size:14px}.heli-form button{width:100%;margin-top:18px;cursor:pointer}
-    .heli-footer{background:#090b0f;color:#aeb4be;padding:28px 0;font-size:13px}
-    @media(max-width:991px){.heli-hero{min-height:590px}.heli-hero .container{padding-top:65px}.heli-section{padding:65px 0}}
-    @media(max-width:575px){.heli-hero{background-position:56% center;min-height:610px}.heli-hero p{font-size:16px}.heli-promo{padding:25px}}
+    :root {
+      --heli-red: #d71920;
+      --heli-gold: #d7ad52;
+      --heli-dark: #11151d;
+    }
+
+    body {
+      font-family: 'Lato', sans-serif;
+    }
+
+    .heli-top {
+      background: #17191e;
+      color: #e7e7e7;
+      font-size: 13px;
+      padding: 9px 0;
+    }
+
+    .heli-hero {
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      color: #fff;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(5,8,14,.94),
+          rgba(5,8,14,.68) 48%,
+          rgba(5,8,14,.12)
+        ),
+        url('img/helicopter-jamhuri-promo.jpg') center 48%/cover no-repeat;
+    }
+
+    .heli-hero:after {
+      content: '';
+      position: absolute;
+      inset: auto 0 0;
+      height: 100px;
+      background: linear-gradient(transparent, #10141b);
+    }
+
+    .heli-hero .container {
+      position: relative;
+      z-index: 1;
+      padding-top: 75px;
+      padding-bottom: 90px;
+    }
+
+    .heli-kicker {
+      font: 800 12px Montserrat, sans-serif;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--heli-gold);
+    }
+
+    .heli-hero h1 {
+      font: 800 clamp(42px, 6vw, 76px)/1.04 Montserrat, sans-serif;
+      max-width: 720px;
+      margin: 18px 0;
+    }
+
+    .heli-hero h1 span {
+      color: #f2cf7b;
+    }
+
+    .heli-hero p {
+      font-size: 18px;
+      max-width: 590px;
+      color: #e4e5e8;
+    }
+
+    .heli-btn {
+      background: var(--heli-red);
+      border: 1px solid var(--heli-red);
+      color: #fff;
+      padding: 14px 23px;
+      font-weight: 800;
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .heli-btn:hover {
+      background: #a90f16;
+      color: #fff;
+    }
+
+    .heli-btn.gold {
+      background: var(--heli-gold);
+      border-color: var(--heli-gold);
+      color: #171717;
+    }
+
+    .heli-section {
+      padding: 82px 0;
+    }
+
+    .heli-dark {
+      background: #11151d;
+      color: #fff;
+    }
+
+    .heli-soft {
+      background: #f5f4f1;
+    }
+
+    .heli-title {
+      font: 800 clamp(30px, 4vw, 46px)/1.12 Montserrat, sans-serif;
+      color: inherit;
+      margin: 12px 0;
+    }
+
+    .heli-lead {
+      max-width: 720px;
+      color: #777d86;
+    }
+
+    .heli-dark .heli-lead {
+      color: #b6bbc4;
+    }
+
+    .heli-card {
+      height: 100%;
+      background: #fff;
+      border: 1px solid #e6e3dd;
+      border-radius: 8px;
+      padding: 26px;
+      box-shadow: 0 8px 28px rgba(0,0,0,.04);
+    }
+
+    .heli-card .ico {
+      font-size: 30px;
+      color: var(--heli-red);
+    }
+
+    .heli-card h3 {
+      font: 700 19px Montserrat, sans-serif;
+      margin: 14px 0 9px;
+    }
+
+    .heli-card p {
+      color: #69707a;
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .heli-dark .heli-card {
+      background: #1a202b;
+      border-color: #303744;
+    }
+
+    .heli-dark .heli-card p {
+      color: #bbc1cb;
+    }
+
+    .heli-promo {
+      background: linear-gradient(110deg, #71131a, #b51d27 60%, #65131a);
+      color: #fff;
+      border-radius: 10px;
+      padding: 34px;
+    }
+
+    .heli-promo .amount {
+      font: 900 clamp(38px, 5vw, 58px) Montserrat, sans-serif;
+    }
+
+    .heli-promo p {
+      color: #f6dddd;
+    }
+
+    .heli-destination {
+      background: #1b222d;
+      border: 1px solid #343b48;
+      border-radius: 6px;
+      padding: 20px;
+      height: 100%;
+    }
+
+    .heli-destination b {
+      display: block;
+      color: #fff;
+    }
+
+    .heli-destination span {
+      display: block;
+      color: #adb5c1;
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    .heli-step {
+      border-top: 3px solid var(--heli-gold);
+      padding-top: 18px;
+    }
+
+    .heli-step .n {
+      color: var(--heli-gold);
+      font-weight: 800;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
+
+    .heli-step p {
+      color: #b8bec8;
+      font-size: 14px;
+    }
+
+    .heli-faq {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .heli-faq details {
+      border-bottom: 1px solid #343b48;
+      padding: 18px 0;
+    }
+
+    .heli-faq summary {
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .heli-faq p {
+      color: #b8bec8;
+      margin: 10px 0 0;
+      font-size: 14px;
+    }
+
+    .heli-form {
+      background: #fff;
+      color: #222;
+      border-radius: 9px;
+      padding: 28px;
+      box-shadow: 0 15px 40px rgba(0,0,0,.16);
+    }
+
+    .heli-form label {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      margin: 13px 0 5px;
+    }
+
+    .heli-form input,
+    .heli-form select,
+    .heli-form textarea {
+      width: 100%;
+      border: 1px solid #d9dce1;
+      border-radius: 4px;
+      padding: 12px;
+      font: inherit;
+      font-size: 14px;
+    }
+
+    .heli-form button {
+      width: 100%;
+      margin-top: 18px;
+      cursor: pointer;
+    }
+
+    .heli-footer {
+      background: #090b0f;
+      color: #aeb4be;
+      padding: 28px 0;
+      font-size: 13px;
+    }
+
+    /* =====================================
+       HELICOPTER VIDEO GALLERY CSS
+    ===================================== */
+
+    .heli-gallery {
+      background: #0b0e14;
+      color: #fff;
+    }
+
+    .heli-gallery .heli-lead {
+      color: #b6bbc4;
+    }
+
+    .heli-gallery .heli-video-card {
+      height: 100%;
+      background: #1a202b;
+      border: 1px solid #343b48;
+      border-radius: 9px;
+      overflow: hidden;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .heli-gallery .heli-video-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(0,0,0,.3);
+    }
+
+    .heli-video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      overflow: hidden;
+    }
+
+    .heli-video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .heli-video-info {
+      padding: 20px;
+    }
+
+    .heli-video-info h3 {
+      font: 700 17px Montserrat, sans-serif;
+      color: #fff;
+      margin: 10px 0;
+    }
+
+    .heli-video-info p {
+      color: #b6bbc4;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .heli-gallery-label {
+      color: var(--heli-gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .heli-gallery .heli-kicker {
+      color: var(--heli-gold);
+    }
+
+    @media(max-width: 991px) {
+      .heli-hero {
+        min-height: 590px;
+      }
+
+      .heli-hero .container {
+        padding-top: 65px;
+      }
+
+      .heli-section {
+        padding: 65px 0;
+      }
+    }
+
+    @media(max-width: 575px) {
+      .heli-hero {
+        background-position: 56% center;
+        min-height: 610px;
+      }
+
+      .heli-hero p {
+        font-size: 16px;
+      }
+
+      .heli-promo {
+        padding: 25px;
+      }
+
+      .heli-video-info {
+        padding: 16px;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <div class="heli-top"><div class="container d-flex flex-wrap justify-content-between"><span><i class="fas fa-map-marker-alt text-danger mr-2"></i>Nairobi, Kenya</span><span><a class="text-white" href="tel:+254741465269">+254 741 465 269</a> &nbsp; | &nbsp; <a class="text-white" href="mailto:whipsurbantravels@gmail.com">whipsurbantravels@gmail.com</a></span></div></div>
-  <div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0"><div class="container"><nav class="navbar navbar-expand-lg navbar-light">
-    <a class="navbar-brand d-flex align-items-center" href="index.html"><img src="img/LOGO.png" alt="WhipsUrban Executives" class="brand-logo"><span class="brand-name"><span class="brand-main">WhipsUrban</span><span class="brand-sub">Executives</span></span></a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-label="Toggle navigation"><span class="fa fa-bars"></span></button>
-    <div class="collapse navbar-collapse" id="navbarCollapse"><div class="navbar-nav mx-auto py-0"><a href="index.html" class="nav-item nav-link">Home</a><a href="about.html" class="nav-item nav-link">About</a><a href="vehicle.html" class="nav-item nav-link">Vehicle Categories</a><a href="helicopter.html" class="nav-item nav-link active">Helicopter Experiences</a><a href="contact.html" class="nav-item nav-link">Contact</a></div><a href="#enquire" class="btn btn-primary rounded-pill py-2 px-4 d-none d-lg-inline-block">Enquire Now</a></div>
-  </nav></div></div>
 
-  <main>
-    <section class="heli-hero"><div class="container"><div class="heli-kicker">WhipsUrban Executive Experiences</div><h1><span>Discover Kenya from a higher perspective.</span></h1><p>From Nairobi city views to memorable tourist adventures, private occasions and executive experiences, enquire about seeing Kenya from the sky.</p><div class="mt-4 d-flex flex-wrap" style="gap:12px"><a class="heli-btn" href="#enquire">ENQUIRE ABOUT A FLIGHT <i class="fas fa-arrow-right ml-2"></i></a><a class="heli-btn gold" href="#experiences">EXPLORE EXPERIENCES</a></div><div class="mt-5 d-flex flex-wrap" style="gap:24px;color:#eee;font-size:13px"><span><i class="fas fa-camera text-warning mr-2"></i>Aerial views</span><span><i class="fas fa-gem text-warning mr-2"></i>Premium experiences</span><span><i class="fas fa-shield-alt text-warning mr-2"></i>Operator-confirmed flights</span></div></div></section>
+<!-- TOP CONTACT BAR -->
+<div class="heli-top">
+  <div class="container d-flex flex-wrap justify-content-between">
+    <span>
+      <i class="fas fa-map-marker-alt text-danger mr-2"></i>
+      Nairobi, Kenya
+    </span>
 
-    <section class="heli-section heli-soft"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:760px"><div class="heli-kicker">Experiences for every guest</div><h2 class="heli-title">A memorable view for every occasion.</h2><p class="heli-lead mx-auto">Whether you are visiting Kenya, celebrating a milestone or planning a premium outing, tell us what you have in mind and we will help you enquire about suitable arrangements.</p></div><div class="row">
-      <div class="col-md-6 col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-globe-africa"></i></div><h3>Tourists & international visitors</h3><p>Make your Kenya holiday unforgettable with scenic flight enquiries, Nairobi sightseeing and tailor-made aerial experiences.</p></article></div>
-      <div class="col-md-6 col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-city"></i></div><h3>Nairobi city views</h3><p>Ask about aerial views of Nairobi's skyline, Garden City surroundings and other city landmarks on approved routes.</p></article></div>
-      <div class="col-md-6 col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-heart"></i></div><h3>Couples & special occasions</h3><p>Plan a proposal, anniversary, birthday or romantic surprise with a memorable experience above the city.</p></article></div>
-      <div class="col-md-6 col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-briefcase"></i></div><h3>Corporate & VIP</h3><p>Enquire about executive arrangements, client experiences, private charters and tailored group outings.</p></article></div>
-      <div class="col-md-6 col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-camera"></i></div><h3>Photography & filming</h3><p>Ask about aerial photography, filming and content creation, subject to operator approval and required permissions.</p></article></div>
-      <div class="col-md-6 col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-helicopter"></i></div><h3>Private & group flights</h3><p>Share your preferred date and number of guests so availability, aircraft capacity and arrangements can be checked.</p></article></div>
-    </div></div></section>
+    <span>
+      <a class="text-white" href="tel:+254741465269">
+        +254 741 465 269
+      </a>
+      &nbsp; | &nbsp;
+      <a class="text-white" href="mailto:whipsurbantravels@gmail.com">
+        whipsurbantravels@gmail.com
+      </a>
+    </span>
+  </div>
+</div>
 
-    <section class="heli-section heli-dark" id="experiences"><div class="container"><div class="mb-5"><div class="heli-kicker">Explore the possibilities</div><h2 class="heli-title">Choose the experience that inspires you.</h2><p class="heli-lead">Routes, aircraft, flight duration, passenger capacity and availability are confirmed by the flight operator for each enquiry.</p></div><div class="row">
-      <div class="col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-binoculars"></i></div><h3>City sightseeing</h3><p>Enquire about Nairobi skyline views and nearby landmarks, including the Garden City area where routing is approved.</p></article></div>
-      <div class="col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-mountain"></i></div><h3>Kenya scenic tours</h3><p>Ask about scenic destinations and landscapes around the Rift Valley, lakes, hills and other locations in Kenya.</p></article></div>
-      <div class="col-lg-4 mb-4"><article class="heli-card"><div class="ico"><i class="fas fa-star"></i></div><h3>Private celebrations</h3><p>Create a special moment for a proposal, birthday, anniversary, family outing or VIP guest.</p></article></div>
-    </div></div></section>
+<!-- NAVIGATION -->
+<div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0">
+  <div class="container">
 
-    <section class="heli-section"><div class="container"><div class="heli-promo row align-items-center"><div class="col-lg-7"><div class="heli-kicker">Full Day Hiring Services</div><div class="amount"></div><h2 class="h3 font-weight-bold"></h2><p class="mb-3">We offer full day helicopter hiring services based on the distance covered.  Contact the team to have a custom Quatation drafted for your specific trip. You are expected to provide the round trip route, along with the date, inclusions and your availability.</p><a href="#enquire" class="heli-btn gold">ASK ABOUT THIS OFFER</a></div><div class="col-lg-5 mt-4 mt-lg-0"><img src="img/helicopter-jamhuri-promo.jpg" alt="WhipsUrban Jamhuri Day helicopter ride promotional poster" class="img-fluid rounded shadow"></div></div></div></section>
+    <nav class="navbar navbar-expand-lg navbar-light">
 
-    <section class="heli-section heli-dark" id="destinations"><div class="container"><div class="mb-5"><div class="heli-kicker">Places to ask about</div><h2 class="heli-title">Explore Kenya from above.</h2><p class="heli-lead">Share the places you would love to see. The licensed operator will confirm whether a route is possible and approved.</p></div><div class="row">
-      <div class="col-6 col-lg-3 mb-3"><div class="heli-destination"><b>Nairobi & Garden City area</b><span>City skyline enquiries</span></div></div><div class="col-6 col-lg-3 mb-3"><div class="heli-destination"><b>Nairobi National Park region</b><span>Scenic landscape enquiries</span></div></div><div class="col-6 col-lg-3 mb-3"><div class="heli-destination"><b>Ngong Hills</b><span>Hills and escarpment scenery</span></div></div><div class="col-6 col-lg-3 mb-3"><div class="heli-destination"><b>Great Rift Valley</b><span>Valley landscape views</span></div></div><div class="col-6 col-lg-3 mb-3"><div class="heli-destination"><b>Lake Naivasha</b><span>Lake and surrounding scenery</span></div></div><div class="col-6 col-lg-3 mb-3"><div class="heli-destination"><b>Mount Longonot</b><span>Volcanic landscape enquiries</span></div></div><div class="col-6 col-lg-3 mb-3"><div class="heli-destination"><b>Maasai Mara</b><span>Safari and charter enquiries</span></div></div><div class="col-6 col-lg-3 mb-3"><div class="heli-destination"><b>Amboseli & beyond</b><span>Tailored destination enquiries</span></div></div>
-    </div></div></section>
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="img/LOGO.png"
+             alt="WhipsUrban Executives"
+             class="brand-logo">
 
-    <section class="heli-section"><div class="container"><div class="text-center mb-5"><div class="heli-kicker">How it works</div><h2 class="heli-title">Three steps to your experience.</h2><p class="heli-lead mx-auto">We help you make an enquiry and confirm the details before any booking is finalised.</p></div><div class="row"><div class="col-md-4 mb-4"><div class="heli-step"><div class="n">STEP 01</div><h4 class="mt-2">Tell us your plans</h4><p>Choose your experience, preferred date, guest numbers and any special requests.</p></div></div><div class="col-md-4 mb-4"><div class="heli-step"><div class="n">STEP 02</div><h4 class="mt-2">Confirm the details</h4><p>Availability, route, duration, aircraft, price and applicable requirements are checked.</p></div></div><div class="col-md-4 mb-4"><div class="heli-step"><div class="n">STEP 03</div><h4 class="mt-2">Prepare for take-off</h4><p>Once confirmed, follow the flight operator's check-in, safety and passenger instructions.</p></div></div></div></div></section>
+        <span class="brand-name">
+          <span class="brand-main">WhipsUrban</span>
+          <span class="brand-sub">Executives</span>
+        </span>
+      </a>
 
-    <section class="heli-section heli-dark"><div class="container"><div class="text-center mb-4"><div class="heli-kicker">Helpful information</div><h2 class="heli-title">Frequently asked questions.</h2></div><div class="heli-faq"><details open><summary>Can tourists and international visitors enquire?</summary><p>Yes. Visitors are welcome to enquire. Share your preferred date, group size and country of residence so the team can advise on arrangements and any identification requirements.</p></details><details><summary>Can I request Nairobi city or Garden City views?</summary><p>You can enquire about Nairobi skyline views and the Garden City area. Exact routing is subject to the licensed operator, aviation approvals, airspace restrictions, security requirements and weather. A specific overflight is not guaranteed.</p></details><details><summary>Is the KSh 30,000 promotion currently available?</summary><p>The supplied Jamhuri Day poster displays KSh 30,000. Contact WhipsUrban to confirm whether the offer is current and what it includes before making payment.</p></details><details><summary>Can I arrange a private flight or group experience?</summary><p>Send your preferred date and guest count. Aircraft capacity, route, pricing and availability will be confirmed for your enquiry.</p></details><details><summary>Can I book for a proposal, birthday or photography?</summary><p>Yes, you can enquire. Special arrangements, photography and filming depend on operator approval and any required permissions.</p></details><details><summary>What if the weather is unsuitable?</summary><p>Flights only operate when conditions and approvals allow. The operator will advise on postponement or rescheduling arrangements.</p></details></div></div></section>
+      <button class="navbar-toggler"
+              type="button"
+              data-toggle="collapse"
+              data-target="#navbarCollapse"
+              aria-label="Toggle navigation">
 
-    <section class="heli-section" id="enquire"><div class="container"><div class="row align-items-start"><div class="col-lg-5 mb-4"><div class="heli-kicker">Start planning</div><h2 class="heli-title">Your seat in the sky starts with an enquiry.</h2><p class="text-muted">Tell us what you are looking for. We will help you check suitable arrangements, availability and pricing.</p><p><strong><i class="fas fa-phone text-danger mr-2"></i>Call / WhatsApp</strong><br><a href="tel:+254741465269">+254 741 465 269</a></p><p><strong><i class="fas fa-envelope text-danger mr-2"></i>Email</strong><br><a href="mailto:whipsurbantravels@gmail.com">whipsurbantravels@gmail.com</a></p><small class="text-muted">Submitting an enquiry does not confirm a flight or collect payment. A booking is confirmed only after the operator confirms availability and booking terms.</small></div><div class="col-lg-7"><form class="heli-form" id="heliEnquiry"><h3 class="mb-3">Helicopter experience enquiry</h3><div class="row"><div class="col-md-6"><label for="guestName">Full name *</label><input id="guestName" name="name" required placeholder="Your full name"></div><div class="col-md-6"><label for="guestPhone">Phone / WhatsApp *</label><input id="guestPhone" name="phone" type="tel" required placeholder="Include country code"></div><div class="col-md-6"><label for="guestEmail">Email</label><input id="guestEmail" name="email" type="email" placeholder="you@example.com"></div><div class="col-md-6"><label for="guestCountry">Country / city</label><input id="guestCountry" name="location" placeholder="Where are you travelling from?"></div><div class="col-md-6"><label for="flightType">Experience</label><select id="flightType" name="experience"><option>Nairobi city / Garden City views</option><option>Tourist scenic flight</option><option>Private or group flight</option><option>Proposal, birthday or anniversary</option><option>Corporate / VIP</option><option>Photography / filming</option><option>Other / not sure yet</option></select></div><div class="col-md-6"><label for="flightDate">Preferred date</label><input id="flightDate" name="date" type="date"></div><div class="col-md-6"><label for="guestCount">Number of guests</label><select id="guestCount" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 or more (please advise)</option></select></div><div class="col-12"><label for="flightNotes">Destinations / additional details</label><textarea id="flightNotes" name="notes" rows="4" placeholder="Tell us what you would like to experience"></textarea></div></div><button type="submit" class="heli-btn">SEND ENQUIRY VIA WHATSAPP <i class="fab fa-whatsapp ml-2"></i></button><small>WhatsApp will open with your enquiry details ready to send.</small></form></div></div></div></section>
-  </main>
-  <footer class="heli-footer"><div class="container d-flex flex-wrap justify-content-between"><span>© WhipsUrban Executives. Drive in Style, Arrive in Class.</span><span>Nairobi, Kenya &nbsp; | &nbsp; <a class="text-warning" href="https://wa.me/254741465269">WhatsApp +254 741 465 269</a></span></div></footer>
-  <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script><script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-  <script>
-    document.getElementById('heliEnquiry').addEventListener('submit', function(e){
-      e.preventDefault(); const d=new FormData(this);
-      const lines=['Hello WhipsUrban Executives, I would like to enquire about a helicopter experience.','Name: '+d.get('name'),'Phone: '+d.get('phone'),'Email: '+(d.get('email')||'Not provided'),'Country / city: '+(d.get('location')||'Not provided'),'Experience: '+d.get('experience'),'Preferred date: '+(d.get('date')||'Flexible'),'Guests: '+d.get('guests'),'Details: '+(d.get('notes')||'None')];
-      window.open('https://wa.me/254741465269?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
-    });
-  </script>
+        <span class="fa fa-bars"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+
+        <div class="navbar-nav mx-auto py-0">
+
+          <a href="index.html" class="nav-item nav-link">Home</a>
+
+          <a href="about.html" class="nav-item nav-link">About</a>
+
+          <a href="vehicle.html" class="nav-item nav-link">
+            Vehicle Categories
+          </a>
+
+          <a href="helicopter.html" class="nav-item nav-link active">
+            Helicopter Experiences
+          </a>
+
+          <!-- NEW GALLERY NAVIGATION LINK -->
+          <a href="#gallery" class="nav-item nav-link">
+            Gallery
+          </a>
+
+          <a href="contact.html" class="nav-item nav-link">Contact</a>
+
+        </div>
+
+        <a href="#enquire"
+           class="btn btn-primary rounded-pill py-2 px-4 d-none d-lg-inline-block">
+          Enquire Now
+        </a>
+
+      </div>
+    </nav>
+  </div>
+</div>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="heli-hero">
+
+  <div class="container">
+
+    <div class="heli-kicker">
+      WhipsUrban Executive Experiences
+    </div>
+
+    <h1>
+      <span>Discover Kenya from a higher perspective.</span>
+    </h1>
+
+    <p>
+      From Nairobi city views to memorable tourist adventures,
+      private occasions and executive experiences, enquire about
+      seeing Kenya from the sky.
+    </p>
+
+    <div class="mt-4 d-flex flex-wrap" style="gap:12px">
+
+      <a class="heli-btn" href="#enquire">
+        ENQUIRE ABOUT A FLIGHT
+        <i class="fas fa-arrow-right ml-2"></i>
+      </a>
+
+      <a class="heli-btn gold" href="#experiences">
+        EXPLORE EXPERIENCES
+      </a>
+
+    </div>
+
+    <div class="mt-5 d-flex flex-wrap"
+         style="gap:24px;color:#eee;font-size:13px">
+
+      <span>
+        <i class="fas fa-camera text-warning mr-2"></i>
+        Aerial views
+      </span>
+
+      <span>
+        <i class="fas fa-gem text-warning mr-2"></i>
+        Premium experiences
+      </span>
+
+      <span>
+        <i class="fas fa-shield-alt text-warning mr-2"></i>
+        Operator-confirmed flights
+      </span>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCES SECTION -->
+<section class="heli-section heli-soft">
+
+  <div class="container">
+
+    <div class="text-center mx-auto mb-5" style="max-width:760px">
+
+      <div class="heli-kicker">Experiences for every guest</div>
+
+      <h2 class="heli-title">
+        A memorable view for every occasion.
+      </h2>
+
+      <p class="heli-lead mx-auto">
+        Whether you are visiting Kenya, celebrating a milestone
+        or planning a premium outing, tell us what you have in
+        mind and we will help you enquire about suitable arrangements.
+      </p>
+
+    </div>
+
+    <div class="row">
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-globe-africa"></i>
+          </div>
+
+          <h3>Tourists & international visitors</h3>
+
+          <p>
+            Make your Kenya holiday unforgettable with scenic
+            flight enquiries, Nairobi sightseeing and tailor-made
+            aerial experiences.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-city"></i>
+          </div>
+
+          <h3>Nairobi city views</h3>
+
+          <p>
+            Ask about aerial views of Nairobi's skyline,
+            Garden City surroundings and other city landmarks
+            on approved routes.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-heart"></i>
+          </div>
+
+          <h3>Couples & special occasions</h3>
+
+          <p>
+            Plan a proposal, anniversary, birthday or romantic
+            surprise with a memorable experience above the city.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-briefcase"></i>
+          </div>
+
+          <h3>Corporate & VIP</h3>
+
+          <p>
+            Enquire about executive arrangements, client
+            experiences, private charters and tailored group outings.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-camera"></i>
+          </div>
+
+          <h3>Photography & filming</h3>
+
+          <p>
+            Ask about aerial photography, filming and content
+            creation, subject to operator approval and required permissions.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-helicopter"></i>
+          </div>
+
+          <h3>Private & group flights</h3>
+
+          <p>
+            Share your preferred date and number of guests so
+            availability, aircraft capacity and arrangements can be checked.
+          </p>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPLORE EXPERIENCES -->
+<section class="heli-section heli-dark" id="experiences">
+
+  <div class="container">
+
+    <div class="mb-5">
+
+      <div class="heli-kicker">Explore the possibilities</div>
+
+      <h2 class="heli-title">
+        Choose the experience that inspires you.
+      </h2>
+
+      <p class="heli-lead">
+        Routes, aircraft, flight duration, passenger capacity
+        and availability are confirmed by the flight operator
+        for each enquiry.
+      </p>
+
+    </div>
+
+    <div class="row">
+
+      <div class="col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-binoculars"></i>
+          </div>
+
+          <h3>City sightseeing</h3>
+
+          <p>
+            Enquire about Nairobi skyline views and nearby
+            landmarks, including the Garden City area where
+            routing is approved.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-mountain"></i>
+          </div>
+
+          <h3>Kenya scenic tours</h3>
+
+          <p>
+            Ask about scenic destinations and landscapes
+            around the Rift Valley, lakes, hills and other
+            locations in Kenya.
+          </p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 mb-4">
+        <article class="heli-card">
+          <div class="ico">
+            <i class="fas fa-star"></i>
+          </div>
+
+          <h3>Private celebrations</h3>
+
+          <p>
+            Create a special moment for a proposal, birthday,
+            anniversary, family outing or VIP guest.
+          </p>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROMOTIONAL OFFER -->
+<section class="heli-section">
+
+  <div class="container">
+
+    <div class="heli-promo row align-items-center">
+
+      <div class="col-lg-7">
+
+        <div class="heli-kicker">
+          Full Day Hiring Services
+        </div>
+
+        <div class="amount"></div>
+
+        <h2 class="h3 font-weight-bold"></h2>
+
+        <p class="mb-3">
+          We offer full day helicopter hiring services based
+          on the distance covered. Contact the team to have
+          a custom quotation drafted for your specific trip.
+
+          You are expected to provide the round trip route,
+          along with the date, inclusions and your availability.
+        </p>
+
+        <a href="#enquire" class="heli-btn gold">
+          ASK ABOUT THIS OFFER
+        </a>
+
+      </div>
+
+      <div class="col-lg-5 mt-4 mt-lg-0">
+
+        <img src="img/helicopter-jamhuri-promo.jpg"
+             alt="WhipsUrban Jamhuri Day helicopter ride promotional poster"
+             class="img-fluid rounded shadow">
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =====================================
+     NEW HELICOPTER VIDEO GALLERY
+====================================== -->
+
+<section class="heli-section heli-gallery" id="gallery">
+
+  <div class="container">
+
+    <div class="text-center mx-auto mb-5"
+         style="max-width:760px">
+
+      <div class="heli-kicker">
+        Experience the journey
+      </div>
+
+      <h2 class="heli-title">
+        Gallery: Kenya from the Sky.
+      </h2>
+
+      <p class="heli-lead mx-auto">
+        Take a glimpse into the excitement of helicopter
+        experiences. Discover breathtaking aerial views,
+        beautiful landscapes and unforgettable journeys
+        across Kenya.
+      </p>
+
+    </div>
+
+    <div class="row">
+
+      <!-- VIDEO 1: NAIROBI CITY VIEWS -->
+
+      <div class="col-lg-4 col-md-6 mb-4">
+
+        <div class="heli-video-card">
+
+          <div class="heli-video-frame">
+
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_1?autoplay=1&mute=1&loop=1&playlist=VIDEO_ID_1&controls=1&rel=0&playsinline=1"
+              title="Nairobi helicopter sightseeing experience"
+              loading="lazy"
+              allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+
+          </div>
+
+          <div class="heli-video-info">
+
+            <div class="heli-gallery-label">
+              City Experience
+            </div>
+
+            <h3>Nairobi Aerial Views</h3>
+
+            <p>
+              Experience Nairobi from a completely different
+              perspective and enjoy beautiful city views.
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- VIDEO 2: KENYA SCENIC TOURS -->
+
+      <div class="col-lg-4 col-md-6 mb-4">
+
+        <div class="heli-video-card">
+
+          <div class="heli-video-frame">
+
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_2?autoplay=1&mute=1&loop=1&playlist=VIDEO_ID_2&controls=1&rel=0&playsinline=1"
+              title="Kenya scenic helicopter trip"
+              loading="lazy"
+              allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+
+          </div>
+
+          <div class="heli-video-info">
+
+            <div class="heli-gallery-label">
+              Scenic Adventures
+            </div>
+
+            <h3>Discover Kenya from Above</h3>
+
+            <p>
+              Enjoy beautiful landscapes and scenic helicopter
+              journeys across Kenya.
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- VIDEO 3: LUXURY HELICOPTER EXPERIENCES -->
+
+      <div class="col-lg-4 col-md-6 mb-4">
+
+        <div class="heli-video-card">
+
+          <div class="heli-video-frame">
+
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_3?autoplay=1&mute=1&loop=1&playlist=VIDEO_ID_3&controls=1&rel=0&playsinline=1"
+              title="Luxury helicopter experience"
+              loading="lazy"
+              allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+
+          </div>
+
+          <div class="heli-video-info">
+
+            <div class="heli-gallery-label">
+              Premium Experiences
+            </div>
+
+            <h3>Luxury in the Sky</h3>
+
+            <p>
+              Discover the excitement of premium helicopter
+              experiences and private trips.
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+
+      <a href="#enquire" class="heli-btn">
+        BOOK YOUR HELICOPTER EXPERIENCE
+        <i class="fas fa-arrow-right ml-2"></i>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="heli-section heli-dark" id="destinations">
+
+  <div class="container">
+
+    <div class="mb-5">
+
+      <div class="heli-kicker">Places to ask about</div>
+
+      <h2 class="heli-title">
+        Explore Kenya from above.
+      </h2>
+
+      <p class="heli-lead">
+        Share the places you would love to see. The licensed
+        operator will confirm whether a route is possible
+        and approved.
+      </p>
+
+    </div>
+
+    <div class="row">
+
+      <div class="col-6 col-lg-3 mb-3">
+        <div class="heli-destination">
+          <b>Nairobi & Garden City area</b>
+          <span>City skyline enquiries</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3 mb-3">
+        <div class="heli-destination">
+          <b>Nairobi National Park region</b>
+          <span>Scenic landscape enquiries</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3 mb-3">
+        <div class="heli-destination">
+          <b>Ngong Hills</b>
+          <span>Hills and escarpment scenery</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3 mb-3">
+        <div class="heli-destination">
+          <b>Great Rift Valley</b>
+          <span>Valley landscape views</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3 mb-3">
+        <div class="heli-destination">
+          <b>Lake Naivasha</b>
+          <span>Lake and surrounding scenery</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3 mb-3">
+        <div class="heli-destination">
+          <b>Mount Longonot</b>
+          <span>Volcanic landscape enquiries</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3 mb-3">
+        <div class="heli-destination">
+          <b>Maasai Mara</b>
+          <span>Safari and charter enquiries</span>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3 mb-3">
+        <div class="heli-destination">
+          <b>Amboseli & beyond</b>
+          <span>Tailored destination enquiries</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="heli-section">
+
+  <div class="container">
+
+    <div class="text-center mb-5">
+
+      <div class="heli-kicker">How it works</div>
+
+      <h2 class="heli-title">
+        Three steps to your experience.
+      </h2>
+
+      <p class="heli-lead mx-auto">
+        We help you make an enquiry and confirm the details
+        before any booking is finalised.
+      </p>
+
+    </div>
+
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+
+        <div class="heli-step">
+
+          <div class="n">STEP 01</div>
+
+          <h4 class="mt-2">Tell us your plans</h4>
+
+          <p>
+            Choose your experience, preferred date,
+            guest numbers and any special requests.
+          </p>
+
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+
+        <div class="heli-step">
+
+          <div class="n">STEP 02</div>
+
+          <h4 class="mt-2">Confirm the details</h4>
+
+          <p>
+            Availability, route, duration, aircraft,
+            price and applicable requirements are checked.
+          </p>
+
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+
+        <div class="heli-step">
+
+          <div class="n">STEP 03</div>
+
+          <h4 class="mt-2">Prepare for take-off</h4>
+
+          <p>
+            Once confirmed, follow the flight operator's
+            check-in, safety and passenger instructions.
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="heli-section heli-dark">
+
+  <div class="container">
+
+    <div class="text-center mb-4">
+
+      <div class="heli-kicker">Helpful information</div>
+
+      <h2 class="heli-title">
+        Frequently asked questions.
+      </h2>
+
+    </div>
+
+    <div class="heli-faq">
+
+      <details open>
+        <summary>
+          Can tourists and international visitors enquire?
+        </summary>
+
+        <p>
+          Yes. Visitors are welcome to enquire. Share your
+          preferred date, group size and country of residence
+          so the team can advise on arrangements and any
+          identification requirements.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          Can I request Nairobi city or Garden City views?
+        </summary>
+
+        <p>
+          You can enquire about Nairobi skyline views and
+          the Garden City area. Exact routing is subject
+          to the licensed operator, aviation approvals,
+          airspace restrictions, security requirements
+          and weather. A specific overflight is not guaranteed.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          Is the KSh 30,000 promotion currently available?
+        </summary>
+
+        <p>
+          The supplied Jamhuri Day poster displays KSh 30,000.
+          Contact WhipsUrban to confirm whether the offer is
+          current and what it includes before making payment.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          Can I arrange a private flight or group experience?
+        </summary>
+
+        <p>
+          Send your preferred date and guest count.
+          Aircraft capacity, route, pricing and availability
+          will be confirmed for your enquiry.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          Can I book for a proposal, birthday or photography?
+        </summary>
+
+        <p>
+          Yes, you can enquire. Special arrangements,
+          photography and filming depend on operator
+          approval and any required permissions.
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          What if the weather is unsuitable?
+        </summary>
+
+        <p>
+          Flights only operate when conditions and approvals
+          allow. The operator will advise on postponement
+          or rescheduling arrangements.
+        </p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY SECTION -->
+<section class="heli-section" id="enquire">
+
+  <div class="container">
+
+    <div class="row align-items-start">
+
+      <div class="col-lg-5 mb-4">
+
+        <div class="heli-kicker">Start planning</div>
+
+        <h2 class="heli-title">
+          Your seat in the sky starts with an enquiry.
+        </h2>
+
+        <p class="text-muted">
+          Tell us what you are looking for. We will help you
+          check suitable arrangements, availability and pricing.
+        </p>
+
+        <p>
+          <strong>
+            <i class="fas fa-phone text-danger mr-2"></i>
+            Call / WhatsApp
+          </strong>
+          <br>
+          <a href="tel:+254741465269">
+            +254 741 465 269
+          </a>
+        </p>
+
+        <p>
+          <strong>
+            <i class="fas fa-envelope text-danger mr-2"></i>
+            Email
+          </strong>
+          <br>
+          <a href="mailto:whipsurbantravels@gmail.com">
+            whipsurbantravels@gmail.com
+          </a>
+        </p>
+
+        <small class="text-muted">
+          Submitting an enquiry does not confirm a flight
+          or collect payment. A booking is confirmed only
+          after the operator confirms availability and
+          booking terms.
+        </small>
+
+      </div>
+
+      <div class="col-lg-7">
+
+        <form class="heli-form" id="heliEnquiry">
+
+          <h3 class="mb-3">
+            Helicopter experience enquiry
+          </h3>
+
+          <div class="row">
+
+            <div class="col-md-6">
+
+              <label for="guestName">Full name *</label>
+
+              <input id="guestName"
+                     name="name"
+                     required
+                     placeholder="Your full name">
+
+            </div>
+
+            <div class="col-md-6">
+
+              <label for="guestPhone">
+                Phone / WhatsApp *
+              </label>
+
+              <input id="guestPhone"
+                     name="phone"
+                     type="tel"
+                     required
+                     placeholder="Include country code">
+
+            </div>
+
+            <div class="col-md-6">
+
+              <label for="guestEmail">Email</label>
+
+              <input id="guestEmail"
+                     name="email"
+                     type="email"
+                     placeholder="you@example.com">
+
+            </div>
+
+            <div class="col-md-6">
+
+              <label for="guestCountry">Country / city</label>
+
+              <input id="guestCountry"
+                     name="location"
+                     placeholder="Where are you travelling from?">
+
+            </div>
+
+            <div class="col-md-6">
+
+              <label for="flightType">Experience</label>
+
+              <select id="flightType" name="experience">
+
+                <option>Nairobi city / Garden City views</option>
+
+                <option>Tourist scenic flight</option>
+
+                <option>Private or group flight</option>
+
+                <option>Proposal, birthday or anniversary</option>
+
+                <option>Corporate / VIP</option>
+
+                <option>Photography / filming</option>
+
+                <option>Other / not sure yet</option>
+
+              </select>
+
+            </div>
+
+            <div class="col-md-6">
+
+              <label for="flightDate">Preferred date</label>
+
+              <input id="flightDate"
+                     name="date"
+                     type="date">
+
+            </div>
+
+            <div class="col-md-6">
+
+              <label for="guestCount">Number of guests</label>
+
+              <select id="guestCount" name="guests">
+
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5 or more (please advise)</option>
+
+              </select>
+
+            </div>
+
+            <div class="col-12">
+
+              <label for="flightNotes">
+                Destinations / additional details
+              </label>
+
+              <textarea id="flightNotes"
+                        name="notes"
+                        rows="4"
+                        placeholder="Tell us what you would like to experience">
+              </textarea>
+
+            </div>
+
+          </div>
+
+          <button type="submit" class="heli-btn">
+
+            SEND ENQUIRY VIA WHATSAPP
+
+            <i class="fab fa-whatsapp ml-2"></i>
+
+          </button>
+
+          <small>
+            WhatsApp will open with your enquiry details ready to send.
+          </small>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="heli-footer">
+
+  <div class="container d-flex flex-wrap justify-content-between">
+
+    <span>
+      © WhipsUrban Executives. Drive in Style, Arrive in Class.
+    </span>
+
+    <span>
+      Nairobi, Kenya &nbsp; | &nbsp;
+
+      <a class="text-warning"
+         href="https://wa.me/254741465269">
+        WhatsApp +254 741 465 269
+      </a>
+    </span>
+
+  </div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// WHATSAPP ENQUIRY FORM
+
+document.getElementById('heliEnquiry').addEventListener('submit', function(e) {
+
+  e.preventDefault();
+
+  const d = new FormData(this);
+
+  const lines = [
+
+    'Hello WhipsUrban Executives, I would like to enquire about a helicopter experience.',
+
+    'Name: ' + d.get('name'),
+
+    'Phone: ' + d.get('phone'),
+
+    'Email: ' + (d.get('email') || 'Not provided'),
+
+    'Country / city: ' + (d.get('location') || 'Not provided'),
+
+    'Experience: ' + d.get('experience'),
+
+    'Preferred date: ' + (d.get('date') || 'Flexible'),
+
+    'Guests: ' + d.get('guests'),
+
+    'Details: ' + (d.get('notes') || 'None')
+
+  ];
+
+  const whatsappURL =
+    'https://wa.me/254741465269?text=' +
+    encodeURIComponent(lines.join('\n'));
+
+  window.open(whatsappURL, '_blank');
+
+});
+
+</script>
+
 </body>
 </html>
