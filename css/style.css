@@ -816,3 +816,14 @@ a{color:#D6A83A;transition:color .25s ease}a:hover,a:focus{color:#F0C65B}
 .border,.border-top,.border-bottom,.border-start,.border-end{border-color:#383838!important}hr{color:#555;opacity:.65}
 .about .about-img .about-banner{background:transparent}
 @media(max-width:991.98px){.navbar-collapse{background:#080808;padding:10px 16px;border-top:1px solid #292929}.navbar-light .navbar-nav .nav-link{color:#F5F5F5!important}}
+
+
+/* Header brand visibility fix: keep “Executives” readable on the dark header. */
+.navbar .brand-sub,
+.navbar-brand .brand-sub,
+.brand-logo .brand-sub,
+.brand-name .brand-sub {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
