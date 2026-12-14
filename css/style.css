@@ -1,5 +1,6 @@
 
 /*** Spinner Start ***/
+/*** Spinner ***/
 #spinner {
     opacity: 0;
     visibility: hidden;
@@ -12,7 +13,6 @@
     visibility: visible;
     opacity: 1;
 }
-
 /*** Spinner End ***/
 
 .back-to-top {
@@ -96,27 +96,18 @@
 
 /*** Icon Animation Start ***/
 @keyframes icon-animat {
-    0% {
-        border-radius: 67% 33% 29% 71% / 39% 46% 54% 61%;
-    }
+    0%  {border-radius: 67% 33% 29% 71% / 39% 46% 54% 61%;}
 
-    25% {
-        border-radius: 69% 31% 19% 81% / 43% 37% 63% 57%;
-    }
+    25% {border-radius: 69% 31% 19% 81% / 43% 37% 63% 57%;}
 
-    50% {
-        border-radius: 67% 33% 16% 84% / 57% 37% 63% 43%;
-    }
+    50% {border-radius: 67% 33% 16% 84% / 57% 37% 63% 43%;}
 
-    75% {
-        border-radius: 77% 23% 61% 39% / 36% 61% 39% 64%;
-    }
+    75% {border-radius: 77% 23% 61% 39% / 36% 61% 39% 64%;}
 
-    100% {
-        border-radius: 67% 33% 29% 71% / 39% 46% 54% 61%;
-    }
+    100% {border-radius: 67% 33% 29% 71% / 39% 46% 54% 61%;}
 }
 /*** Icon Animation End ***/
+
 
 /*** Navbar Start ***/
 .nav-bar {
@@ -181,18 +172,20 @@
     opacity: 1;
 }
 
+
+
 @media (min-width: 992px) {
     .navbar .nav-item .dropdown-menu {
-        display: block;
-        visibility: hidden;
-        top: 100%;
-        transform: rotateX(-75deg);
-        transform-origin: 0% 0%;
-        border: 0;
-        border-radius: 10px;
-        margin-top: 8px !important;
-        transition: .5s;
-        opacity: 0;
+    display: block;
+    visibility: hidden;
+    top: 100%;
+    transform: rotateX(-75deg);
+    transform-origin: 0% 0%;
+    border: 0;
+    border-radius: 10px;
+    margin-top: 8px !important;
+    transition: .5s;
+    opacity: 0;
     }
 }
 
@@ -245,8 +238,8 @@
     border: 6px solid var(--bs-white);
     border-radius: 15px;
     padding: 0;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    margin-top:10px;
+    margin-bottom:10px;
     background-color: var(--bs-secondary);
     opacity: 1;
     transition: 0.5s;
@@ -271,7 +264,7 @@
     background-position: center top;
     background-repeat: no-repeat;
     background-size: cover;
-    padding: 60px 0;
+    padding: 60px 0 60px 0;
     transition: 0.5s;
 }
 
@@ -297,8 +290,8 @@
 }
 
 .about .about-item .about-item-inner .about-icon {
-    width: 90px;
-    height: 90px;
+    width: 90px; 
+    height: 90px; 
     border-radius: 67% 33% 29% 71% / 39% 46% 54% 61%;
     display: flex;
     align-items: center;
@@ -437,8 +430,11 @@
 .categories-carousel .owl-nav .owl-next {
     right: 0;
 }
+```css
+/* ================================
+   WHIPSURBAN EXECUTIVES BRAND
+   ================================ */
 
-/*** WhipsUrban Executives Branding ***/
 .brand-logo {
     display: flex;
     align-items: center;
@@ -456,7 +452,27 @@
     flex-direction: column;
     line-height: 1;
 }
+.brand-main {
+    font-family: "Audiowide", sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #000;
+    white-space: nowrap;
+}
 
+.brand-sub {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 5px;
+    color: #000;
+    margin-top: 6px;
+    margin-left: 2px;
+}
+
+
+/* WhipsUrban - Ethnocentric */
 .brand-main {
     font-family: "Ethnocentric", sans-serif;
     font-size: 25px;
@@ -465,7 +481,13 @@
     color: #ff0000;
     white-space: nowrap;
 }
+.brand-logo {
+    height: 55px;
+    width: auto;
+    margin-right: 12px;
+}
 
+/* Executives - Montserrat Light */
 .brand-sub {
     font-family: "Montserrat", sans-serif;
     font-size: 17px;
@@ -476,6 +498,7 @@
     margin-left: 2px;
 }
 
+/* Mobile */
 @media (max-width: 576px) {
     .brand-logo img {
         width: 50px;
@@ -490,6 +513,8 @@
         letter-spacing: 3px;
     }
 }
+```
+
 
 .categories-carousel .owl-nav .owl-prev:hover,
 .categories-carousel .owl-nav .owl-next:hover {
@@ -498,7 +523,8 @@
 }
 /*** Cars Categories End ***/
 
-/*** Generic Item Start ***/
+
+/***  Start ***/
 . .-item {
     border-radius: 10px;
     transition: 0.5s;
@@ -536,7 +562,7 @@
 
 . .-item:hover .-img img {
     transform: scale(1.2);
-}
+}  
 
 . .-item .-content {
     position: relative;
@@ -545,8 +571,8 @@
 
 . .-item .-content .-date {
     position: absolute;
-    top: 0;
-    left: 25px;
+    top: 0; 
+    left: 25px; 
     transform: translateY(-50%);
     padding: 12px 25px;
     border-radius: 10px;
@@ -558,7 +584,7 @@
     display: flex;
     justify-content: space-between;
 }
-/*** Generic Item End ***/
+/***  End ***/
 
 /*** Team Start ***/
 .team .team-item {
@@ -598,7 +624,9 @@
     transition: 0.5s;
 }
 
-.team .team-item:hover .team-content h4,
+.team .team-item:hover .team-content h4 {
+    color: var(--bs-white);
+}
 .team .team-item:hover .team-content p {
     color: var(--bs-white);
 }
@@ -650,8 +678,8 @@
 }
 
 .contact .contact-add-item .contact-icon {
-    width: 90px;
-    height: 90px;
+    width: 90px; 
+    height: 90px; 
     border-radius: 67% 33% 29% 71% / 39% 46% 54% 61%;
     display: flex;
     align-items: center;
@@ -665,7 +693,9 @@
     animation-iteration-count: infinite;
     transition: 0.5s;
 }
+
 /*** Contact End ***/
+
 
 /*** Footer Start ***/
 .footer {
@@ -701,28 +731,11 @@
 }
 /*** Footer End ***/
 
-/*** Copyright Start ***/
+/*** copyright Start ***/
 .copyright {
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     background: var(--bs-dark);
 }
-/*** Copyright End ***/
+/*** copyright end ***/
 
-/* Helicopter route map: preserve original image proportions. */
-.helicopter-route-image {
-    display: block;
-    width: 100%;
-    max-width: 900px;
-    height: auto !important;
-    max-height: none;
-    object-fit: contain;
-    margin: 0 auto;
-}
 
-@media (max-width: 767.98px) {
-    .helicopter-route-image {
-        width: 100%;
-        height: auto !important;
-        max-width: 100%;
-    }
-}
