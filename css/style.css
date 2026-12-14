@@ -306,6 +306,10 @@
     transition: 0.5s;
 }
 
+.about .about-banner-row {
+    margin-top: 1.5rem;
+}
+
 .about .about-img {
     position: relative;
     display: flex;
@@ -313,40 +317,31 @@
     justify-content: center;
     width: 100%;
     height: auto;
-    padding: 0 18px 12px 0;
+    padding: 0;
+    margin: 0 auto;
 }
 
 .about .about-img .about-banner {
     display: block;
-    width: 100%;
-    max-width: 680px;
+    width: auto;
+    max-width: min(100%, 850px);
     height: auto;
-    max-height: 420px;
+    max-height: 440px;
     object-fit: contain;
     object-position: center;
     border-radius: 14px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
 }
 
-.about .about-img::after {
-    content: "";
-    position: absolute;
-    width: 9px;
-    height: 92%;
-    top: 0;
-    right: 0;
-    border-radius: 10px;
-    background: var(--bs-primary);
-    z-index: -1;
-}
-
 @media (max-width: 767.98px) {
-    .about .about-img {
-        padding: 0 10px 8px 0;
+    .about .about-banner-row {
+        margin-top: 1rem;
     }
 
     .about .about-img .about-banner {
-        max-height: 280px;
+        width: 100%;
+        max-width: 100%;
+        max-height: none;
         border-radius: 12px;
     }
 }
@@ -739,3 +734,23 @@
 /*** copyright end ***/
 
 
+
+
+/* Helicopter route map: preserve the source image proportions on every screen. */
+.helicopter-route-image {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto !important;
+    max-height: none;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+@media (max-width: 767.98px) {
+    .helicopter-route-image {
+        width: 100%;
+        height: auto !important;
+        max-width: 100%;
+    }
+}
