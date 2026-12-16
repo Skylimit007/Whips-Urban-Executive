@@ -394,7 +394,31 @@
         padding: 16px;
       }
     }
-  </style>
+  
+/* Helicopter fleet cards — aligned with the black, gold and red WhipsUrban theme */
+.heli-fleet-section { background: #080808; }
+.heli-fleet-card {
+  overflow: hidden;
+  border: 1px solid rgba(214,168,58,.35);
+  border-radius: 16px;
+  background: #151515;
+  box-shadow: 0 12px 28px rgba(0,0,0,.22);
+  transition: transform .25s ease, border-color .25s ease;
+}
+.heli-fleet-card:hover { transform: translateY(-5px); border-color: #D6A83A; }
+.heli-fleet-card > img { display:block; width:100%; height:220px; object-fit:cover; background:#050505; }
+.heli-fleet-card-body { padding:22px; }
+.heli-fleet-card-body h3 { color:#fff; font-size:1.25rem; margin:0 0 16px; }
+.heli-fleet-meta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:20px; color:#c8c8c8; }
+.heli-fleet-meta i { color:#D6A83A; margin-right:6px; }
+.heli-fleet-price { color:#D6A83A; font-weight:700; }
+.heli-fleet-card .heli-btn { display:inline-flex; text-decoration:none; }
+@media (max-width:575.98px) {
+  .heli-fleet-card > img { height:190px; }
+  .heli-fleet-card-body { padding:18px; }
+}
+
+</style>
 </head>
 
 <body>
@@ -726,6 +750,84 @@
 </section>
 
 <!-- PROMOTIONAL OFFER -->
+
+<section class="heli-section heli-fleet-section" id="helicopter-fleet">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width: 780px;">
+      <div class="heli-kicker">Our aircraft</div>
+      <h2 class="heli-title">Explore our helicopter fleet.</h2>
+      <p class="heli-lead mx-auto">View the aircraft options available for scenic flights, executive transfers and private experiences. Aircraft, rates, passenger capacity and availability are confirmed when you enquire.</p>
+    </div>
+    <div class="row">
+      <div class="col-md-6 col-lg-4 mb-4">
+      <article class="heli-fleet-card h-100">
+        <img src="img/ROBINSON-R66.jpg" alt="Robinson R66 helicopter" loading="lazy">
+        <div class="heli-fleet-card-body">
+          <h3>Robinson R66</h3>
+          <div class="heli-fleet-meta">
+            <span><i class="fas fa-users"></i> 4 Seats</span>
+            <span class="heli-fleet-price">USD 1400/Hour</span>
+          </div>
+          <a class="heli-btn gold" href="#enquire">Enquire about this aircraft</a>
+        </div>
+      </article>
+    </div>
+<div class="col-md-6 col-lg-4 mb-4">
+      <article class="heli-fleet-card h-100">
+        <img src="img/BELL-206-JETRANGER.jpg" alt="Bell 206 Jetranger helicopter" loading="lazy">
+        <div class="heli-fleet-card-body">
+          <h3>Bell 206 Jetranger</h3>
+          <div class="heli-fleet-meta">
+            <span><i class="fas fa-users"></i> 4 Seats</span>
+            <span class="heli-fleet-price">USD 1500/Hour</span>
+          </div>
+          <a class="heli-btn gold" href="#enquire">Enquire about this aircraft</a>
+        </div>
+      </article>
+    </div>
+<div class="col-md-6 col-lg-4 mb-4">
+      <article class="heli-fleet-card h-100">
+        <img src="img/BELL-206L.jpg" alt="Bell 206L Longranger helicopter" loading="lazy">
+        <div class="heli-fleet-card-body">
+          <h3>Bell 206L Longranger</h3>
+          <div class="heli-fleet-meta">
+            <span><i class="fas fa-users"></i> 6 Seats</span>
+            <span class="heli-fleet-price">USD 2300/Hour</span>
+          </div>
+          <a class="heli-btn gold" href="#enquire">Enquire about this aircraft</a>
+        </div>
+      </article>
+    </div>
+<div class="col-md-6 col-lg-4 mb-4">
+      <article class="heli-fleet-card h-100">
+        <img src="img/AIRBUS-H130.jpg" alt="Airbus H130 helicopter" loading="lazy">
+        <div class="heli-fleet-card-body">
+          <h3>Airbus H130</h3>
+          <div class="heli-fleet-meta">
+            <span><i class="fas fa-users"></i> 6 Seats</span>
+            <span class="heli-fleet-price">USD 2500/Hour</span>
+          </div>
+          <a class="heli-btn gold" href="#enquire">Enquire about this aircraft</a>
+        </div>
+      </article>
+    </div>
+<div class="col-md-6 col-lg-4 mb-4">
+      <article class="heli-fleet-card h-100">
+        <img src="img/AIRBUS-H120.jpg" alt="Airbus H120 helicopter" loading="lazy">
+        <div class="heli-fleet-card-body">
+          <h3>Airbus H120</h3>
+          <div class="heli-fleet-meta">
+            <span><i class="fas fa-users"></i> 6 seats</span>
+            <span class="heli-fleet-price">USD 2500/hour</span>
+          </div>
+          <a class="heli-btn gold" href="#enquire">Enquire about this aircraft</a>
+        </div>
+      </article>
+    </div>
+    </div>
+  </div>
+</section>
+
 <section class="heli-section">
 
   <div class="container">
